@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>testing</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      .container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 15px;
+        width: 500px;
+        height: 500px;
+        /* background-color: grey; */
+      }
+
+      .div--1 {
+        background-color: hsl(212, 45%, 89%);
+      }
+
+      .div--2 {
+        background-color: hsl(216, 15%, 48%);
+      }
+
+      .div--3 {
+        background-color: hsl(218, 44%, 22%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="div div--1"></div>
+      <div class="div div--2"></div>
+      <div class="div div--3"></div>
+    </div>
+  </body>
+</html>
