@@ -8,3 +8,7 @@ MY PROCESS
 BUILT WITH
 HTML5 markup
 CSS custom properties
+
+AUTHOR
+Website - Ilya
+Frontend Mentor/Email - iljanovickij@gmail.com
