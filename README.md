@@ -1,2 +1,10 @@
-﻿my first project in HTML/CC.
- I have just one screenshot of the project since it is the same for 1440px and 375px screens
+﻿![Project Screenshot](./project-screenshot/375px-1440px.png)
+
+LINKS
+Solution URL: ...
+Live Site URL: (https://learner-1999-qr-code.netlify.app/)
+
+MY PROCESS
+BUILT WITH
+HTML5 markup
+CSS custom properties
